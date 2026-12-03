@@ -1,96 +1,135 @@
+<!-- Banner -->
 <div align="center">
 
-# Syeda Rana Manal
+<img src="https://vercel.app" alt="Syeda Rana Manal" width="100%">
 
-### AI Solutions & LLM Evaluation Engineer
+**LLM Evaluation &nbsp;•&nbsp; Agentic AI (MCP) &nbsp;•&nbsp; RAG Systems &nbsp;•&nbsp; Computer Vision**
 
-![LLM Evaluation](https://shields.io)
-![Multi-Agent Systems](https://shields.io)
-![RAG Systems](https://shields.io)
-![Computer Vision](https://shields.io)
-
-<br/>
-
-[![LinkedIn](https://shields.io)](https://linkedin.com)
-[![Email](https://shields.io)](mailto:syedamanals86@gmail.com)
-[![GitHub](https://shields.io)](https://github.com)
+<a href="https://linkedin.com"><img src="https://shields.io" alt="LinkedIn"></a>
+<a href="mailto:syedamanals86@gmail.com"><img src="https://shields.io" alt="Email"></a>
+<a href="https://github.com"><img src="https://shields.io" alt="GitHub"></a>
 
 </div>
 
 ---
 
-## Overview
+## 👩‍💻 About
 
-Computer Science graduate (**B.E., VTU, 2026**) focused on designing, evaluating, and deploying reliable AI systems. My work centers on **Large Language Model (LLM) evaluation, multi-agent orchestration (MCP), and local RAG architectures**—measuring retrieval faithfulness, refusal accuracy, and hardware-constrained latency rather than relying on assumptions.
+I'm a Computer Science graduate who enjoys building and evaluating reliable AI systems. I design LLM, RAG, and multi-agent workflows with a focus on measuring faithfulness, retrieval accuracy, and latency—then package them with Docker so they run anywhere.
 
 | | |
-| :--- | :--- |
-| **Core Focus** | LLM Evaluation Harnesses · Multi-Agent Workflows (MCP) · Local RAG Systems · Applied Computer Vision |
-| **Experience** | AI/ML Intern, **Era Foundation (ComedKares)** — dataset curation, CNN modeling, evaluation & multilingual web deployment |
-| **Availability** | Dammam, Saudi Arabia · Open to Remote AI Solutions & LLM Evaluation Roles |
+| :-- | :-- |
+| 🎓 **Education** | B.E. in Computer Science and Engineering (VTU, 2026 · CGPA: 8.85) |
+| 💼 **Experience** | 4-month AI/ML Internship, Era Foundation (ComedKares): dataset curation, CNN modeling, evaluation, and multilingual web deployment |
+| 🚀 **Focus Areas** | LLM Evaluation, Multi-Agent Systems (MCP), Retrieval-Augmented Generation (RAG), Applied Computer Vision |
+| 📍 **Location** | Dammam, Saudi Arabia · Open to Remote Roles |
 
 ---
 
-## Selected Projects
+## 🛠️ Tech Stack
 
-### 1. [Agentic AI Codex Workflows — Multi-Agent Job & Company Research Pipeline](https://github.com/agent-ai-codex-workflows)
-> *Collaborative two-agent system powered by Gemini API, Codex CLI, and Model Context Protocol (MCP) servers with human-in-the-loop safety gates.*
+**Languages**
 
-- **Multi-Agent Orchestration:** Coordinates a **Company Research Agent** and a **Job Application Agent** across **Firecrawl**, **Notion**, and **Gmail MCP servers** to scrape live listings, verify active openings, log structured statuses in Notion, draft and send company outreach emails, and monitor incoming replies.
-- **Guardrails & Reliability:** Enforced human-in-the-loop approval gates prior to external tool execution (email dispatch, database writes) and strict primary-source grounding to eliminate fabricated company details.
-- **Stack:** `Gemini API` · `Codex CLI` · `Model Context Protocol (MCP)` · `Notion MCP` · `Firecrawl MCP` · `Gmail MCP`
+![Python](https://shields.io)
+![SQL](https://shields.io)
+![C++](https://shields.io)
+![C](https://shields.io)
+![Java](https://shields.io)
+![JavaScript](https://shields.io)
+![MATLAB](https://shields.io)
+
+**LLMs, Agentic AI & Generative AI**
+
+![Gemini API](https://shields.io)
+![Agentic AI](https://shields.io)
+![MCP](https://shields.io)
+![Codex CLI](https://shields.io)
+![Ollama](https://shields.io)
+![RAG](https://shields.io)
+![Sentence-Transformers](https://shields.io)
+![Deep Learning](https://shields.io)
+![PyTorch](https://shields.io)
+![TensorFlow](https://shields.io)
+![Keras](https://shields.io)
+![OpenCV](https://shields.io)
+![YOLOv11](https://shields.io)
+![EasyOCR](https://shields.io)
+![RapidOCR](https://shields.io)
+
+*Model evaluation: Faithfulness, retrieval hit rate, refusal accuracy, WER/CER, latency benchmarking*
+
+**Analytics & Visualization**
+
+![Pandas](https://shields.io)
+![NumPy](https://shields.io)
+![Scikit-learn](https://shields.io)
+![Seaborn](https://shields.io)
+![Matplotlib](https://shields.io)
+![Plotly](https://shields.io)
+![Tableau](https://shields.io)
+![Jupyter](https://shields.io)
+
+*Feature engineering, EDA, data wrangling*
+
+**Backend, Databases & MLOps**
+
+![FastAPI](https://shields.io)
+![Flask](https://shields.io)
+![Streamlit](https://shields.io)
+![MySQL](https://shields.io)
+![Qdrant](https://shields.io)
+![Docker](https://shields.io)
+![Jenkins](https://shields.io)
+![Git](https://shields.io)
+![Linux](https://shields.io)
+![pytest](https://shields.io)
+
+*REST APIs, Docker Compose, GitHub*
 
 ---
 
-### 2. [Private PDF Chatbot (RAG) & Automated Evaluation Harness](https://github.com/RAG-Private-pdf-chatbot)
-> *Offline, privacy-first document Q&A system with page-level citations and an automated regression testing suite.*
+## 🚀 Featured Projects
 
-- **RAG Architecture:** Built with sentence-aware chunking (1,000 chars, 200-char overlap), 384-dim `all-MiniLM-L6-v2` embeddings, dual query rewriting, and Qdrant vector retrieval exposed via a 7-endpoint FastAPI service and Streamlit UI.
-- **Evaluation & Optimization:** Engineered an automated evaluation harness measuring retrieval hit rate, answer keyword score, faithfulness, refusal accuracy, and latency; benchmarked three local LLMs (`llama3.2:3b`, `llama3.2:1b`, `gemma3:1b`) on 2 GB VRAM to achieve a **2.7x inference speedup** (8.13 tokens/sec).
-- **Stack:** `Python` · `FastAPI` · `Qdrant` · `Ollama` · `Sentence-Transformers` · `Streamlit` · `Docker Compose`
+### 🤖 [Agentic AI Codex Workflows — Multi-Agent Job & Company Research Pipeline](https://github.com/agent-ai-codex-workflows)
+A collaborative two-agent workflow powered by Gemini API and Codex CLI that automates job discovery, company verification, Notion tracking, and email outreach.
+- Coordinates a Company Research Agent and Job Application Agent across Firecrawl, Notion, and Gmail MCP servers to verify active openings, log structured statuses in Notion, draft/send outreach emails, and monitor incoming replies
+- Enforces human-in-the-loop approval gates before external actions and strict primary-source grounding to prevent hallucinations
 
----
+`Gemini API` `Codex CLI` `MCP` `Notion` `Firecrawl` `Gmail`
 
-### 3. [PlateScope — Automated License Plate Detection & OCR Pipeline](https://github.com/License_plate_recg)
-> *End-to-end computer vision pipeline for real-time license plate detection and text extraction from video streams.*
+### 🧠 [Private PDF Chatbot (RAG) & Automated Evaluation Harness](https://github.com/RAG-Private-pdf-chatbot)
+A fully local chatbot that answers questions from your PDFs with page-level citations. Documents never leave your machine.
+- Page-aware chunking, vector search with Qdrant, and local LLMs through Ollama
+- Query rewriting, streaming answers, and an automated evaluation harness (retrieval hit rate, faithfulness, refusal accuracy, latency)
+- Benchmarked three local models on 2 GB VRAM, boosting inference speed by ~2.7x (8.13 tokens/sec)
 
-- **Model Performance:** Fine-tuned a custom YOLOv11n detector paired with EasyOCR, achieving **97.5% mAP@50** (98.4% precision, 95.2% recall) across video uploads up to 500 MB.
-- **System Deployment:** Built a modular CLI and Flask web application backed by MySQL with tunable OCR confidence thresholds, plate deduplication, and one-click CSV export.
-- **Stack:** `Python` · `YOLOv11` · `EasyOCR` · `OpenCV` · `Flask` · `MySQL`
+`Python` `FastAPI` `Streamlit` `Qdrant` `Ollama` `Docker`
 
----
+### 🚗 [PlateScope — License Plate Recognition](https://github.com/License_plate_recg)
+Detects license plates in uploaded videos and reads their text with 97.5% detection accuracy.
+- Custom YOLOv11n detection fine-tuned for 50 epochs (640 px) paired with EasyOCR text recognition
+- Samples video frames across uploads up to 500 MB and returns unique plates with confidence scores and timestamps
+- Results stored in MySQL with deduplication, CSV export, and a Flask web interface
 
-### 4. [Cryptocurrency Risk Management & Price Prediction System](https://github.com/crypto-risk-management-and-prediction)
-> *Multi-asset market intelligence, 7-day forecasting, and portfolio risk analytics dashboard tracking the top 100 cryptocurrencies.*
+`Python` `Flask` `OpenCV` `YOLOv11` `EasyOCR` `MySQL`
 
-- **Forecasting & Risk Engine:** Trained a 100-tree Random Forest Regressor on 17 lagged and technical features (SMAs, RSI) evaluated via RMSE, MAE, and R², paired with live portfolio metrics for **95% Value at Risk (VaR), Sharpe Ratio, and Maximum Drawdown**.
-- **Resilient Ingestion:** Built a fault-tolerant multi-API data pipeline (CoinGecko, CryptoCompare, Fear & Greed Index) with rate-limit fallback logic.
-- **Stack:** `Python` · `Scikit-learn` · `Pandas` · `NumPy` · `Streamlit` · `Plotly`
+### 📈 [Crypto Risk Management and Prediction](https://github.com/crypto-risk-management-and-prediction)
+Analyzes cryptocurrency market trends and financial risk, with a live dashboard tracking the top 100 cryptocurrencies.
+- 7-day price forecasting using a 100-tree Random Forest Regressor trained on 17 technical and lag features, paired with 95% Value at Risk (VaR), Sharpe Ratio, and Maximum Drawdown analytics
+- Resilient multi-API ingestion pipeline (CoinGecko, CryptoCompare, Fear & Greed Index) with rate-limit fallback handling
 
----
+`Python` `Scikit-learn` `Pandas` `Streamlit` `Plotly`
 
-### 5. [Plant Disease Diagnosis System](https://github.com/Plant_disease_diagnosis_system)
-> *Deep learning crop diagnostic application trained on 60,000+ leaf images with multilingual accessibility.*
+### 🌿 [Plant Disease Diagnosis System](https://github.com/Plant_disease_diagnosis_system)
+Identifies plant diseases from leaf images and suggests remedies (~90% validation accuracy).
+- Deep learning CNN model built with TensorFlow and Keras on a 60,000+ image dataset
+- Web interface (HTML, CSS, JavaScript, Flask) supporting English, Hindi, Urdu, and Kannada for accessible local diagnostics
 
-- **Modeling & Deployment:** Built and evaluated a TensorFlow/Keras CNN achieving **~90% validation accuracy**, deployed as an interactive Flask web application supporting English, Hindi, Urdu, and Kannada.
-- **Stack:** `Python` · `TensorFlow` · `Keras` · `NumPy` · `Flask`
-
----
-
-## Technical Stack
-
-| Category | Tools & Methodologies |
-| :--- | :--- |
-| **LLMs & Agentic AI** | Gemini API, Ollama, RAG, Model Context Protocol (MCP), Codex CLI, Prompt Engineering, Sentence-Transformers |
-| **Evaluation & Safety** | Automated Evaluation Harnesses, Faithfulness, Retrieval Hit Rate, Refusal Accuracy, Latency Benchmarking, WER/CER, Human-in-the-Loop Guardrails |
-| **ML & Computer Vision** | PyTorch, TensorFlow, Keras, Scikit-learn, OpenCV, YOLOv11, EasyOCR, Pandas, NumPy |
-| **Backend, Data & MLOps** | FastAPI, Flask, Streamlit, Qdrant, MySQL, Docker, Docker Compose, Git, Linux, pytest |
-| **Languages** | Python, SQL, C++, C, Java, JavaScript |
+`Python` `TensorFlow` `Keras` `Flask` `HTML/CSS/JS`
 
 ---
 
-## Education & Certifications
+## 📜 Certifications
 
-- **B.E. in Computer Science and Engineering** · Visvesvaraya Technological University *(2022 – 2026 · CGPA: 8.85)*
-- **Certifications:** Agentic AI (Internshala) · Python Programming (Udemy)
-
+- **Agentic AI** · Internshala
+- **Python for Data Science** · Udemy
