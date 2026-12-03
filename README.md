@@ -1,16 +1,16 @@
 <!-- Banner -->
 <div align="center">
- 
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=190&section=header&text=Syeda%20Rana%20Manal&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=AI%20and%20Machine%20Learning%20Engineer&descSize=20&descAlignY=60" alt="Syeda Rana Manal" width="100%">
- 
+
 **LLM Applications &nbsp;·&nbsp; Agentic AI &nbsp;·&nbsp; RAG Systems &nbsp;·&nbsp; AI Solutions &nbsp;·&nbsp; Python**
- 
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/syeda-rana-manal)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:syedamanals86@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/syedamanals86-debug)
- 
+
 </div>
- 
+
 ---
 
 ## About
@@ -53,6 +53,17 @@ I work across the AI stack, with a focus on AI solutions and LLM evaluation. I b
 
 *Model evaluation: WER/CER, faithfulness, retrieval hit rate*
 
+**AI Agents & Tooling**
+
+![Gemini API](https://img.shields.io/badge/Gemini%20API-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
+![Codex CLI](https://img.shields.io/badge/Codex%20CLI-412991?style=flat-square&logo=openai&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-7B2CBF?style=flat-square)
+![Firecrawl](https://img.shields.io/badge/Firecrawl-F97316?style=flat-square)
+![Notion](https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white)
+![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)
+
+*Agentic workflows, human-in-the-loop approval, source-grounded guardrails*
+
 **Data Science & Analytics**
 
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
@@ -85,45 +96,81 @@ I work across the AI stack, with a focus on AI solutions and LLM evaluation. I b
 
 ## Featured Projects
 
-### [Agentic AI Codex Workflows](https://github.com/syedamanals86-debug/agent-ai-codex-workflows)
-Multi-agent workflows that connect LLMs to real tools while keeping a human in control and answers tied to sources.
-- Built with the Gemini API and Codex CLI, with Firecrawl, Notion, and Gmail connected as MCP servers
-- Human-in-the-loop approval gates so sensitive actions run only after review
-- Source-grounded guardrails that reduce hallucination by tying outputs to retrieved sources
+### 🤖 Job Search and Company Research Agents
 
-`Python` `Gemini API` `Codex CLI` `MCP` `Firecrawl` `Notion` `Gmail`
+Built a two-agent workflow powered by the Gemini API and Codex CLI to automate job discovery and outreach. The Company Research Agent scrapes live openings via Firecrawl, verifies that roles are still active, and gathers company details strictly from primary sources to prevent hallucinations. The Job Application Agent logs listings in Notion, drafts tailored outreach emails, sends them via Gmail only after my explicit approval, and tracks replies.
 
-### [Private PDF Chatbot (RAG)](https://github.com/syedamanals86-debug/RAG-Private-pdf-chatbot)
-A fully local chatbot that answers questions from your PDFs with page-level citations. Documents never leave your machine.
-- Page-aware chunking, vector search with Qdrant, and local LLMs through Ollama
-- Evaluation harness measuring retrieval hit rate, faithfulness, refusal accuracy, and latency, alongside query rewriting and streaming answers
-- Benchmarked three local models and picked the one that ran about 2.7x faster on limited hardware
+**Tools**
 
-`Python` `FastAPI` `Streamlit` `Qdrant` `Ollama` `Docker`
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Gemini API](https://img.shields.io/badge/Gemini%20API-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
+![Codex CLI](https://img.shields.io/badge/Codex%20CLI-412991?style=flat-square&logo=openai&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-7B2CBF?style=flat-square)
+![Firecrawl](https://img.shields.io/badge/Firecrawl-F97316?style=flat-square)
+![Notion](https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white)
+![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)
 
-### [License Plate Recognition](https://github.com/syedamanals86-debug/License_plate_recg)
-Detects license plates in uploaded videos and reads their text.
-- YOLOv11 detection fine-tuned on a Roboflow dataset (50 epochs, 640 px), with EasyOCR text recognition
-- Samples video frames and returns unique plates with confidence scores and timestamps
-- Results stored in MySQL, with CSV export and a Flask web interface for uploading videos and reviewing past analyses
+[View project](https://github.com/syedamanals86-debug/agent-ai-codex-workflows)
 
-`Python` `Flask` `OpenCV` `YOLOv11` `EasyOCR` `MySQL`
+### 📄 Private PDF Chatbot (RAG)
 
-### [Crypto Risk Management and Price Prediction](https://github.com/syedamanals86-debug/crypto-risk-management-and-prediction)
-An interactive dashboard that predicts cryptocurrency prices with machine learning and measures financial risk.
-- Random Forest Regressor trained on price and volume lag features, SMA and RSI indicators; evaluated with RMSE, MAE, and R²
-- Risk indicators: volatility, Sharpe ratio, maximum drawdown, and Value at Risk (95%)
-- Keyword-based news sentiment analysis and Plotly visualizations in a Streamlit app
+Built a fully local Retrieval-Augmented Generation (RAG) assistant using Qdrant and Ollama that lets users chat with their PDFs offline and view page-level citations—ensuring private documents never leave their machine. Added an automated evaluation suite to measure retrieval hit rate, answer faithfulness, and refusal accuracy, and benchmarked local models to boost response speed by 2.7x on constrained hardware.
 
-`Python` `Scikit-learn` `Pandas` `Streamlit` `Plotly`
+**Tools**
 
-### [Plant Disease Diagnosis System](https://github.com/syedamanals86-debug/Plant_disease_diagnosis_system)
-Identifies plant diseases from leaf images and suggests remedies.
-- Deep learning model built with TensorFlow and Keras, organized as a modular pipeline for data loading, training, evaluation, and prediction
-- Web interface (HTML, CSS, JavaScript) where users upload a leaf photo and get the diagnosis with disease information and recommended solutions
-- Multilingual support in English, Hindi, Urdu, and Kannada to make it usable for local farmers
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+![Sentence-Transformers](https://img.shields.io/badge/Sentence--Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-`Python` `TensorFlow` `Keras` `HTML/CSS/JS`
+[View project](https://github.com/syedamanals86-debug/RAG-Private-pdf-chatbot)
+
+### 🚗 License Plate Recognition
+
+Built a computer vision web application using YOLOv11 and EasyOCR that detects vehicle license plates in uploaded videos and extracts plate numbers with 97.5% detection accuracy. Deduplicates plates across video frames, logs confidence scores and timestamps in MySQL, and provides one-click CSV exports.
+
+**Tools**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![YOLOv11](https://img.shields.io/badge/YOLOv11-00A3A3?style=flat-square)
+![EasyOCR](https://img.shields.io/badge/EasyOCR-FF6B35?style=flat-square)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+[View project](https://github.com/syedamanals86-debug/License_plate_recg)
+
+### 📈 Crypto Risk Management and Price Prediction
+
+Built a market intelligence and risk dashboard using Scikit-learn and Streamlit that tracks the top 100 cryptocurrencies, forecasts 7-day price trends, and evaluates market sentiment. Computes key portfolio risk metrics—including 95% Value at Risk (VaR), Sharpe Ratio, and maximum drawdown—using a resilient multi-API data pipeline.
+
+**Tools**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
+
+[View project](https://github.com/syedamanals86-debug/crypto-risk-management-and-prediction)
+
+### 🌿 Plant Disease Diagnosis System
+
+Built a deep learning diagnostic web app using TensorFlow and Keras (~90% validation accuracy) that identifies crop diseases from uploaded leaf photos and recommends treatments. Designed with a multilingual interface supporting English, Hindi, Urdu, and Kannada for local accessibility.
+
+**Tools**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=white)
+
+[View project](https://github.com/syedamanals86-debug/Plant_disease_diagnosis_system)
 
 ---
 
