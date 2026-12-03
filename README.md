@@ -1,10 +1,13 @@
 <div align="center">
 
-<img src="https://vercel.app" alt="Syeda Rana Manal" width="100%">
+# Syeda Rana Manal
 
-<br/>
+### AI Solutions & LLM Evaluation Engineer
 
-**LLM Evaluation &nbsp;•&nbsp; Multi-Agent Systems (MCP) &nbsp;•&nbsp; Retrieval-Augmented Generation (RAG) &nbsp;•&nbsp; Computer Vision**
+![LLM Evaluation](https://shields.io)
+![Multi-Agent Systems](https://shields.io)
+![RAG Systems](https://shields.io)
+![Computer Vision](https://shields.io)
 
 <br/>
 
@@ -18,9 +21,9 @@
 
 ## Overview
 
-Computer Science graduate (**B.E., VTU, 2026**) specializing in building, evaluating, and deploying production-ready AI systems. My work focuses on **Large Language Model (LLM) evaluation, multi-agent orchestration (MCP), and local RAG architectures**—measuring retrieval faithfulness, refusal accuracy, and hardware-constrained latency rather than relying on assumptions.
+Computer Science graduate (**B.E., VTU, 2026**) focused on designing, evaluating, and deploying reliable AI systems. My work centers on **Large Language Model (LLM) evaluation, multi-agent orchestration (MCP), and local RAG architectures**—measuring retrieval faithfulness, refusal accuracy, and hardware-constrained latency rather than relying on assumptions.
 
-| Area | Details |
+| | |
 | :--- | :--- |
 | **Core Focus** | LLM Evaluation Harnesses · Multi-Agent Workflows (MCP) · Local RAG Systems · Applied Computer Vision |
 | **Experience** | AI/ML Intern, **Era Foundation (ComedKares)** — dataset curation, CNN modeling, evaluation & multilingual web deployment |
@@ -33,7 +36,7 @@ Computer Science graduate (**B.E., VTU, 2026**) specializing in building, evalua
 ### 1. [Agentic AI Codex Workflows — Multi-Agent Job & Company Research Pipeline](https://github.com/agent-ai-codex-workflows)
 > *Collaborative two-agent system powered by Gemini API, Codex CLI, and Model Context Protocol (MCP) servers with human-in-the-loop safety gates.*
 
-- **Multi-Agent Orchestration:** Coordinates a **Company Research Agent** and a **Job Application Agent** across **Firecrawl**, **Notion**, and **Gmail MCP servers** to scrape live listings, verify active openings, log structured statuses in Notion, draft and dispatch outreach emails, and monitor incoming replies.
+- **Multi-Agent Orchestration:** Coordinates a **Company Research Agent** and a **Job Application Agent** across **Firecrawl**, **Notion**, and **Gmail MCP servers** to scrape live listings, verify active openings, log structured statuses in Notion, draft and send company outreach emails, and monitor incoming replies.
 - **Guardrails & Reliability:** Enforced human-in-the-loop approval gates prior to external tool execution (email dispatch, database writes) and strict primary-source grounding to eliminate fabricated company details.
 - **Stack:** `Gemini API` · `Codex CLI` · `Model Context Protocol (MCP)` · `Notion MCP` · `Firecrawl MCP` · `Gmail MCP`
 
@@ -90,3 +93,4 @@ Computer Science graduate (**B.E., VTU, 2026**) specializing in building, evalua
 
 - **B.E. in Computer Science and Engineering** · Visvesvaraya Technological University *(2022 – 2026 · CGPA: 8.85)*
 - **Certifications:** Agentic AI (Internshala) · Python Programming (Udemy)
+
