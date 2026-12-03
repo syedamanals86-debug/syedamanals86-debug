@@ -1,32 +1,31 @@
 <!-- Banner -->
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=190&section=header&text=Syeda%20Rana%20Manal&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=AI%20%2F%20Machine%20Learning%20Engineer&descSize=20&descAlignY=60" alt="Syeda Rana Manal" width="100%">
-
-**Computer Vision &nbsp;•&nbsp; LLM Applications &nbsp;•&nbsp; Data Science**
-
+ 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=190&section=header&text=Syeda%20Rana%20Manal&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=AI%20and%20Machine%20Learning%20Engineer&descSize=20&descAlignY=60" alt="Syeda Rana Manal" width="100%">
+ 
+**LLM Applications &nbsp;·&nbsp; Agentic AI &nbsp;·&nbsp; RAG Systems &nbsp;·&nbsp; AI Solutions &nbsp;·&nbsp; Python**
+ 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/syeda-rana-manal)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:syedamanals86@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/syedamanals86-debug)
-
+ 
 </div>
-
+ 
 ---
 
-## 👩‍💻 About
+## About
 
-I'm a Computer Science graduate who enjoys turning data into working AI products. I build machine learning, computer vision, and LLM-based applications, then package them with Docker so they run anywhere.
+I work across the AI stack, with a focus on AI solutions and LLM evaluation. I build, test, and evaluate LLM applications, agentic workflows that use the Model Context Protocol (MCP), and RAG systems, with an emphasis on measurable quality and grounded answers.
 
 | | |
 | :-- | :-- |
-| 🎓 **Education** | B.E. in Computer Science and Engineering (VTU, 2026) · M.Tech in Computer Science and Engineering (2026 to 2028) |
-| 💼 **Experience** | 4-month Data Science and AI/ML Internship, Era Foundation: data cleaning, EDA, feature engineering, visualization |
-| 🌱 **Learning** | Agentic AI, RAG evaluation, model deployment |
-| 📍 **Location** | Dammam, Saudi Arabia |
+| **Education** | B.E. in Computer Science and Engineering (VTU, 2026) |
+| **Experience** | Data Science and AI/ML Intern, Era Foundation (4 months) |
+| **Focus areas** | AI engineering, LLM applications, AI solutions, Python development |
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 **Languages**
 
@@ -38,7 +37,7 @@ I'm a Computer Science graduate who enjoys turning data into working AI products
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white)
 
-**ML & Generative AI**
+**Generative AI, LLMs & Machine Learning**
 
 ![Deep Learning](https://img.shields.io/badge/Deep%20Learning-4B8BBE?style=flat-square)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
@@ -84,17 +83,25 @@ I'm a Computer Science graduate who enjoys turning data into working AI products
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
-### 🧠 [Private PDF Chatbot (RAG)](https://github.com/syedamanals86-debug/RAG-Private-pdf-chatbot)
+### [Agentic AI Codex Workflows](https://github.com/syedamanals86-debug/agent-ai-codex-workflows)
+Multi-agent workflows that connect LLMs to real tools while keeping a human in control and answers tied to sources.
+- Built with the Gemini API and Codex CLI, with Firecrawl, Notion, and Gmail connected as MCP servers
+- Human-in-the-loop approval gates so sensitive actions run only after review
+- Source-grounded guardrails that reduce hallucination by tying outputs to retrieved sources
+
+`Python` `Gemini API` `Codex CLI` `MCP` `Firecrawl` `Notion` `Gmail`
+
+### [Private PDF Chatbot (RAG)](https://github.com/syedamanals86-debug/RAG-Private-pdf-chatbot)
 A fully local chatbot that answers questions from your PDFs with page-level citations. Documents never leave your machine.
 - Page-aware chunking, vector search with Qdrant, and local LLMs through Ollama
-- Query rewriting, streaming answers, and an evaluation harness (retrieval hit rate, faithfulness, latency)
+- Evaluation harness measuring retrieval hit rate, faithfulness, refusal accuracy, and latency, alongside query rewriting and streaming answers
 - Benchmarked three local models and picked the one that ran about 2.7x faster on limited hardware
 
 `Python` `FastAPI` `Streamlit` `Qdrant` `Ollama` `Docker`
 
-### 🚗 [License Plate Recognition](https://github.com/syedamanals86-debug/License_plate_recg)
+### [License Plate Recognition](https://github.com/syedamanals86-debug/License_plate_recg)
 Detects license plates in uploaded videos and reads their text.
 - YOLOv11 detection fine-tuned on a Roboflow dataset (50 epochs, 640 px), with EasyOCR text recognition
 - Samples video frames and returns unique plates with confidence scores and timestamps
@@ -102,12 +109,15 @@ Detects license plates in uploaded videos and reads their text.
 
 `Python` `Flask` `OpenCV` `YOLOv11` `EasyOCR` `MySQL`
 
-### 📈 [Crypto Risk Management and Prediction](https://github.com/syedamanals86-debug/crypto-risk-management-and-prediction)
-Analyzes cryptocurrency market trends and financial risk, with a dashboard to track multiple currencies.
+### [Crypto Risk Management and Price Prediction](https://github.com/syedamanals86-debug/crypto-risk-management-and-prediction)
+An interactive dashboard that predicts cryptocurrency prices with machine learning and measures financial risk.
+- Random Forest Regressor trained on price and volume lag features, SMA and RSI indicators; evaluated with RMSE, MAE, and R²
+- Risk indicators: volatility, Sharpe ratio, maximum drawdown, and Value at Risk (95%)
+- Keyword-based news sentiment analysis and Plotly visualizations in a Streamlit app
 
-`Python` `Data Analysis` `Visualization`
+`Python` `Scikit-learn` `Pandas` `Streamlit` `Plotly`
 
-### 🌿 [Plant Disease Diagnosis System](https://github.com/syedamanals86-debug/Plant_disease_diagnosis_system)
+### [Plant Disease Diagnosis System](https://github.com/syedamanals86-debug/Plant_disease_diagnosis_system)
 Identifies plant diseases from leaf images and suggests remedies.
 - Deep learning model built with TensorFlow and Keras, organized as a modular pipeline for data loading, training, evaluation, and prediction
 - Web interface (HTML, CSS, JavaScript) where users upload a leaf photo and get the diagnosis with disease information and recommended solutions
@@ -115,19 +125,19 @@ Identifies plant diseases from leaf images and suggests remedies.
 
 `Python` `TensorFlow` `Keras` `HTML/CSS/JS`
 
+---
 
-## 📜 Certifications
+## Certifications
 
 - **Python for Data Science** · Udemy
 - **Agentic AI** · Internshala
 
 ---
 
-## 📊 GitHub Stats
+## Let's Connect
 
-<div align="center">
+I am open to opportunities across AI, machine learning, and software development. Feel free to reach out.
 
-<img src="https://github-readme-stats.vercel.app/api?username=syedamanals86-debug&show_icons=true&hide_border=true&theme=transparent" alt="GitHub stats" height="165">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=syedamanals86-debug&layout=compact&hide_border=true&theme=transparent" alt="Top languages" height="165">
+[syedamanals86@gmail.com](mailto:syedamanals86@gmail.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/syeda-rana-manal)
 
-</div
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%" alt="">
